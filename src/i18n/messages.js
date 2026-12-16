@@ -21,7 +21,7 @@ export const messages = {
     },
     more: 'Ver más sobre',
     sections: [
-      { id: 'destinos', image: 'ventajas', label: 'Destinos', pre: 'Volamos a más de', big: '40', post: 'destinos en tres continentes', align: 'left' },
+      { id: 'destinos', image: 'ventajas', label: 'Destinos', pre: 'Volamos a', big: '8', post: 'destinos en tres continentes', align: 'left' },
       { id: 'experiencia', image: 'servicios', label: 'Experiencia', pre: 'Más de', big: '15', post: 'años volando por el Sur', align: 'right' },
       { id: 'flota', image: 'flota', label: 'Flota', pre: 'Una flota moderna de', big: '12', post: 'aeronaves de última generación', align: 'left' },
       { id: 'nosotros', image: 'nosotros', label: 'Nosotros', pre: 'Cada vuelo, un compromiso con', big: '100%', post: 'puntualidad y seguridad', align: 'right' },
@@ -125,7 +125,7 @@ export const messages = {
     },
     more: 'Learn more about',
     sections: [
-      { id: 'destinos', image: 'ventajas', label: 'Destinations', pre: 'We fly to over', big: '40', post: 'destinations on three continents', align: 'left' },
+      { id: 'destinos', image: 'ventajas', label: 'Destinations', pre: 'We fly to', big: '8', post: 'destinations on three continents', align: 'left' },
       { id: 'experiencia', image: 'servicios', label: 'Experience', pre: 'More than', big: '15', post: 'years flying across the South', align: 'right' },
       { id: 'flota', image: 'flota', label: 'Fleet', pre: 'A modern fleet of', big: '12', post: 'next-generation aircraft', align: 'left' },
       { id: 'nosotros', image: 'nosotros', label: 'About us', pre: 'Every flight, a commitment to', big: '100%', post: 'punctuality and safety', align: 'right' },

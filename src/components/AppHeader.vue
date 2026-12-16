@@ -39,10 +39,10 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
     <button
       type="button"
       class="header__burger"
-      :aria-label="t.menu.open"
+      :aria-label="menuOpen ? t.menu.close : t.menu.open"
       aria-controls="main-menu"
       :aria-expanded="menuOpen"
-      @click="menuOpen = true"
+      @click="menuOpen = !menuOpen"
     >
       <span></span><span></span><span></span>
     </button>

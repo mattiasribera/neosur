@@ -167,7 +167,7 @@ onBeforeUnmount(() => {
       <div class="vignette" aria-hidden="true"></div>
       <div class="grain" aria-hidden="true"></div>
 
-      <p v-if="loading" class="stage__loading" role="status">Cargando…</p>
+      <p v-if="loading" class="stage__loading" role="status">{{ t.common.loading }}</p>
 
       <!-- Chapter 0: hero -->
       <div class="chapter chapter-0 chapter--hero">
