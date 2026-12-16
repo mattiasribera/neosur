@@ -105,3 +105,7 @@ button { font-family: inherit; }
 
 /* Keeps the footer below the fold while a lazy-loaded view arrives (avoids layout shift) */
 #main { min-height: 100svh; }
+
+/* Hide the native scrollbar (scrolling still works); used on the home page */
+html.no-scrollbar { scrollbar-width: none; }
+html.no-scrollbar::-webkit-scrollbar { display: none; }

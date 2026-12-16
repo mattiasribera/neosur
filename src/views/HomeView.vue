@@ -130,6 +130,8 @@ const goTo = (id) => scrollToTarget(`#${id}`)
 
 onMounted(async () => {
   headerTone.value = 'dark'
+  // The custom progress line replaces the browser scrollbar on this page
+  document.documentElement.classList.add('no-scrollbar')
   ctx = gsap.context(buildTimeline, root.value)
 
   // Load Three.js only on the client, after the text is already on screen
@@ -144,6 +146,7 @@ onMounted(async () => {
 })
 
 onBeforeUnmount(() => {
+  document.documentElement.classList.remove('no-scrollbar')
   ctx?.revert()
   visibility?.disconnect()
   scene?.dispose()
