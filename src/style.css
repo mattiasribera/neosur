@@ -102,3 +102,6 @@ button { font-family: inherit; }
 }
 .chip:hover { border-color: var(--navy); }
 .chip.is-active { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+/* Keeps the footer below the fold while a lazy-loaded view arrives (avoids layout shift) */
+#main { min-height: 100svh; }

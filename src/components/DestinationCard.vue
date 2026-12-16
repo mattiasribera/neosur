@@ -17,7 +17,7 @@ const { t } = useLang()
       <span>{{ destination.codigo }}</span>
     </div>
 
-    <p class="dest__code" aria-hidden="true">{{ destination.codigo }}</p>
+    <span class="dest__code" :data-code="destination.codigo" aria-hidden="true"></span>
     <h2 class="dest__city">{{ destination.ciudad }}</h2>
     <p class="dest__country">{{ destination.pais }} · {{ destination.region }}</p>
 
@@ -70,6 +70,8 @@ const { t } = useLang()
   color: rgba(11, 26, 51, .06);
   pointer-events: none;
 }
+/* Decorative watermark drawn with CSS so it is not read as text content */
+.dest__code::after { content: attr(data-code); }
 .dest__city { margin: 22px 0 2px; font-size: 1.6rem; font-weight: 300; }
 .dest__country { margin: 0; color: var(--navy-soft); font-size: .9rem; }
 
