@@ -1,0 +1,2 @@
+# Never upload local env files (vercel link writes a short-lived token here)
+.env*

@@ -50,7 +50,7 @@ server.use('/destinos', (req, res, next) => {
 
 server.use(router)
 
-const PORT = process.env.PORT || 3000
+const PORT = process.env.PORT || 3001 // Render sets PORT; locally the app expects 3001
 const HOST = process.env.HOST || '0.0.0.0'
 server.listen(PORT, HOST, () => {
   console.log(`NeoSur API running on http://${HOST}:${PORT}`)

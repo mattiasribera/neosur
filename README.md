@@ -106,7 +106,7 @@ npm run api:reset   # restaura los datos originales de la API
    npm run deploy
    ```
 
-   El script compila con `VITE_API_URL` apuntando a la API de Render (`build:prod`) y publica la carpeta `dist/`. El archivo `public/vercel.json` redirige todas las rutas a `index.html` para que Vue Router funcione al recargar la página.
+   El script (`scripts/deploy.mjs`, funciona en Windows, macOS y Linux) compila con `VITE_API_URL` apuntando a la API de Render, vincula `dist/` al proyecto `neosur` la primera vez y publica esa carpeta. El archivo `public/vercel.json` redirige todas las rutas a `index.html` para que Vue Router funcione al recargar la página.
 
 > En el plan gratuito, Render «duerme» la API tras 15 minutos sin uso: la primera petición puede tardar unos 30 s (la app muestra «Cargando…»). Los cambios en los datos se pierden al reiniciarse el servicio.
 
