@@ -1,0 +1,10 @@
+# Render Blueprint: deploys the NeoSur REST API (JSON Server) as a free web service.
+services:
+  - type: web
+    name: neosur-api
+    runtime: node
+    plan: free
+    rootDir: api
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /destinos

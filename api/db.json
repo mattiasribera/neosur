@@ -1,0 +1,114 @@
+{
+  "destinos": [
+    {
+      "id": 1,
+      "ciudad": "Buenos Aires",
+      "pais": "Argentina",
+      "codigo": "EZE",
+      "region": "Sudamérica",
+      "precio": 320,
+      "duracion": "3h 10m"
+    },
+    {
+      "id": 2,
+      "ciudad": "Santiago",
+      "pais": "Chile",
+      "codigo": "SCL",
+      "region": "Sudamérica",
+      "precio": 290,
+      "duracion": "3h 05m"
+    },
+    {
+      "id": 3,
+      "ciudad": "Lima",
+      "pais": "Perú",
+      "codigo": "LIM",
+      "region": "Sudamérica",
+      "precio": 260,
+      "duracion": "2h 40m"
+    },
+    {
+      "id": 4,
+      "ciudad": "São Paulo",
+      "pais": "Brasil",
+      "codigo": "GRU",
+      "region": "Sudamérica",
+      "precio": 340,
+      "duracion": "3h 25m"
+    },
+    {
+      "id": 5,
+      "ciudad": "Bogotá",
+      "pais": "Colombia",
+      "codigo": "BOG",
+      "region": "Sudamérica",
+      "precio": 410,
+      "duracion": "4h 50m"
+    },
+    {
+      "id": 6,
+      "ciudad": "Miami",
+      "pais": "Estados Unidos",
+      "codigo": "MIA",
+      "region": "Norteamérica",
+      "precio": 690,
+      "duracion": "7h 15m"
+    },
+    {
+      "id": 7,
+      "ciudad": "Ciudad de México",
+      "pais": "México",
+      "codigo": "MEX",
+      "region": "Norteamérica",
+      "precio": 640,
+      "duracion": "7h 40m"
+    },
+    {
+      "id": 8,
+      "ciudad": "Madrid",
+      "pais": "España",
+      "codigo": "MAD",
+      "region": "Europa",
+      "precio": 980,
+      "duracion": "10h 55m"
+    }
+  ],
+  "reservas": [
+    {
+      "id": 1,
+      "pasajero": "Lucía Fernández",
+      "email": "lucia.fernandez@correo.com",
+      "documento": "8456123",
+      "destinoId": 1,
+      "fecha": "2027-01-20",
+      "pasajeros": 2,
+      "clase": "economica",
+      "estado": "confirmada",
+      "creadaEn": "2026-12-01T14:22:00.000Z"
+    },
+    {
+      "id": 2,
+      "pasajero": "Diego Rojas",
+      "email": "diego.rojas@correo.com",
+      "documento": "6123987",
+      "destinoId": 8,
+      "fecha": "2027-02-14",
+      "pasajeros": 1,
+      "clase": "ejecutiva",
+      "estado": "pendiente",
+      "creadaEn": "2026-12-05T09:10:00.000Z"
+    },
+    {
+      "id": 3,
+      "pasajero": "Valeria Gutiérrez",
+      "email": "valeria.g@correo.com",
+      "documento": "9874561",
+      "destinoId": 3,
+      "fecha": "2027-01-08",
+      "pasajeros": 3,
+      "clase": "economica",
+      "estado": "confirmada",
+      "creadaEn": "2026-12-09T18:45:00.000Z"
+    }
+  ]
+}

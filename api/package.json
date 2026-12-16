@@ -1,0 +1,15 @@
+{
+  "name": "neosur-api",
+  "private": true,
+  "version": "1.0.0",
+  "description": "REST API for NeoSur (JSON Server)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
