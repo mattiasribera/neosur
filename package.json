@@ -8,7 +8,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "api": "PORT=3001 npm --prefix api start",
-    "api:reset": "cp api/db.seed.json api/db.json"
+    "api:reset": "cp api/db.seed.json api/db.json",
+    "build:prod": "VITE_API_URL=https://neosur-api.onrender.com vite build",
+    "deploy": "npm run build:prod && cd dist && vercel deploy --prod --yes --name neosur"
   },
   "dependencies": {
     "@fontsource-variable/exo-2": "^5.3.1",

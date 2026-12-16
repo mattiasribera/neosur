@@ -96,10 +96,29 @@ npm run api:reset   # restaura los datos originales de la API
 
 ## Despliegue
 
-1. **API en Render**: *New → Blueprint* y elegir este repositorio (usa `render.yaml`). Render publica `api/` como servicio web.
-2. **Frontend en Vercel**: importar el repositorio (preset **Vite**) y definir la variable de entorno `VITE_API_URL` con la URL de Render. `vercel.json` redirige todas las rutas a `index.html` para que Vue Router funcione al recargar.
+- **App**: https://neosur.vercel.app (Vercel)
+- **API**: https://neosur-api.onrender.com (Render)
+
+1. **API en Render**: *New → Blueprint* y elegir este repositorio. Render lee `render.yaml` y publica la carpeta `api/` como servicio web.
+2. **Frontend en Vercel**: con la [CLI de Vercel](https://vercel.com/docs/cli) iniciada (`vercel login`), ejecutar:
+
+   ```bash
+   npm run deploy
+   ```
+
+   El script compila con `VITE_API_URL` apuntando a la API de Render (`build:prod`) y publica la carpeta `dist/`. El archivo `public/vercel.json` redirige todas las rutas a `index.html` para que Vue Router funcione al recargar la página.
 
 > En el plan gratuito, Render «duerme» la API tras 15 minutos sin uso: la primera petición puede tardar unos 30 s (la app muestra «Cargando…»). Los cambios en los datos se pierden al reiniciarse el servicio.
+
+## Pruebas
+
+| Prueba | Resultado |
+|--------|-----------|
+| Lighthouse (escritorio): inicio, destinos, reservas, nueva reserva | Accesibilidad 100 en las cuatro vistas; rendimiento 91–97 |
+| Lighthouse (móvil): reservas | Rendimiento 99, accesibilidad 100 |
+| CRUD en producción: crear, editar estado y eliminar una reserva | Correcto |
+| Validación: enviar el formulario vacío | 4 errores por campo, resumen y foco en el primer campo |
+| API caída | Mensaje «No se pudo conectar con el servidor…» y botón «Reintentar» |
 
 ## Créditos
 
