@@ -7,7 +7,7 @@ export const API_URL = import.meta.env.VITE_API_URL || `${window.location.protoc
 
 export const http = axios.create({
   baseURL: API_URL,
-  timeout: 15000, // the free hosting may need a few seconds to wake up
+  timeout: 60000, // the free Render plan can take ~30-50 s to wake the API up
   headers: { 'Content-Type': 'application/json' },
 })
 
