@@ -102,8 +102,9 @@ function buildTimeline() {
   textOut(2, 3.0)
   tl.to('.bg-sky', { autoAlpha: 1, duration: 0.6 }, 3.1)
   tl.to(state, { ground: 0, duration: 0.4 }, 3.0)
-  tl.to(state, { cx: -14, cy: 1, cz: -6, lx: 0, ly: 4, lz: 12, duration: 1.1 }, 3.0)
-  tl.to(state, { pz: 30, py: 9, rx: -0.22, duration: 1.1, ease: 'power2.in' }, 3.0)
+  // The plane keeps climbing until the veil covers it, so it never freezes on screen
+  tl.to(state, { cx: -14, cy: 1, cz: -6, lx: 0, ly: 4, lz: 12, duration: 1.8, ease: 'sine.inOut' }, 3.0)
+  tl.to(state, { pz: 30, py: 9, rx: -0.22, duration: 1.8, ease: 'power1.in' }, 3.0)
   tl.to(state, { clouds: 0.55, speed: 0.4, duration: 0.8 }, 3.3)
   textIn(3, 3.65)
 
@@ -119,11 +120,10 @@ function buildTimeline() {
   textOut(4, 6.1)
   tl.to('.bg-dusk', { autoAlpha: 1, duration: 0.8 }, 6.1)
   tl.to('.sun', { autoAlpha: 1, yPercent: -18, duration: 1.1 }, 6.2)
-  tl.to(state, { rz: -0.6, ry: -0.5, px: 14, py: 5, pz: 6, clouds: 0.25, duration: 1.1, ease: 'power2.in' }, 6.1)
-  tl.to(state, { cx: -3, cy: 0.5, lx: 2, ly: 2, duration: 1.1 }, 6.1)
+  // Drifts away until the very end of the scroll instead of stopping and holding
+  tl.to(state, { rz: -0.6, ry: -0.5, px: 14, py: 5, pz: 6, clouds: 0.25, duration: 1.9, ease: 'power1.in' }, 6.1)
+  tl.to(state, { cx: -3, cy: 0.5, lx: 2, ly: 2, duration: 1.9, ease: 'sine.inOut' }, 6.1)
   textIn(5, 6.75)
-
-  tl.to({}, { duration: 0.8 }) // hold the last chapter
 }
 
 const goTo = (id) => scrollToTarget(`#${id}`)
